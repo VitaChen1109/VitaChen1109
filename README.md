@@ -1,6 +1,14 @@
-## Hi there 👋
+## Hi there 👋 I'm Vita — Curious about how things work, and why.
+
+
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitaChen1109/VitaChen1109/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VitaChen1109/VitaChen1109/output/github-contribution-grid-snake.svg"><img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/VitaChen1109/VitaChen1109/output/github-contribution-grid-snake.svg"></picture>
+
+:bulb: Turning user insights into product decisions, from onboarding to activation<br>
+:bulb: Designing personal AI agents for task delegation and collaboration<br>
+:bulb: Hands-on coding as a product manager
+
+📧 Contact me at [vitachen1109@gmail.com](mailto:vitachen1109@gmail.com)
 
 <!--
 **VitaChen1109/VitaChen1109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
